@@ -1,5 +1,3 @@
-# Systemd
-
 A sample unit file is provided in `contrib/ircd.service`. You'll need to install and enable it manually.
 
 ## 1. Install
